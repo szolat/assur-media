@@ -1,0 +1,41 @@
+1
+00:00:00,000 --> 00:00:01,124
+¿Ruta equivocada?
+
+2
+00:00:01,167 --> 00:00:04,678
+Un patio puede mandar agua en dos
+direcciones aunque parezca una sola
+
+3
+00:00:04,678 --> 00:00:05,238
+superficie.
+
+4
+00:00:05,300 --> 00:00:10,612
+El 25 de noviembre, el Servicio
+Meteorológico pronosticó de 75 a 150
+
+5
+00:00:10,612 --> 00:00:11,393
+milímetros
+
+6
+00:00:11,433 --> 00:00:14,301
+para el sur de Veracruz. Eso no es
+lluvia de diseño.
+
+7
+00:00:14,367 --> 00:00:18,457
+Antes de elegir el canal, dibuja las
+flechas y delimita qué superficie
+
+8
+00:00:18,457 --> 00:00:19,742
+realmente lo alimenta.
+
+9
+00:00:19,800 --> 00:00:22,692
+Revisa el área en la Calculadora
+Hidráulica de ASSUR.
+
