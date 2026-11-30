@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:01,093
+¿Red equivocada?
+
+2
+00:00:01,167 --> 00:00:06,323
+Para 2024, el INEGI reportó servicio de
+drenaje y alcantarillado en 2,006
+
+3
+00:00:06,323 --> 00:00:07,099
+municipios.
+
+4
+00:00:07,167 --> 00:00:10,046
+Ese dato no mide por separado el
+drenaje pluvial.
+
+5
+00:00:10,100 --> 00:00:14,205
+En obra, no conectes un canal de lluvia
+a una tubería solo porque está cerca.
+
+6
+00:00:14,267 --> 00:00:18,522
+Identifica la red receptora autorizada
+en el plano antes de conectar.
+
+7
+00:00:18,567 --> 00:00:20,940
+Comparte tu plano de drenaje con ASSUR.
+
