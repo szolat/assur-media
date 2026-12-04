@@ -1,0 +1,41 @@
+1
+00:00:00,000 --> 00:00:01,201
+¿Muro o cubierta?
+
+2
+00:00:01,267 --> 00:00:04,827
+Proyecto con paneles ISOCINDU en
+un empaque de chile en Quila,
+
+3
+00:00:04,827 --> 00:00:05,286
+Sinaloa.
+
+4
+00:00:05,333 --> 00:00:09,600
+Si mandas solo los m² totales, las
+propuestas que recibas no van a
+
+5
+00:00:09,600 --> 00:00:10,635
+ser comparables.
+
+6
+00:00:10,700 --> 00:00:14,215
+Separa los metros de muro, con
+alturas, vanos y esquinas.
+
+7
+00:00:14,267 --> 00:00:17,889
+En cubierta, indica la pendiente y
+el largo de cada lámina.
+
+8
+00:00:17,933 --> 00:00:21,326
+Ordena esos datos en la
+calculadora de paneles de ASSUR y
+
+9
+00:00:21,326 --> 00:00:22,636
+mándanos tu solicitud.
+
