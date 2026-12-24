@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:01,140
+¿Cuántos litros son?
+
+2
+00:00:01,200 --> 00:00:03,963
+En un patio de mil
+m², un milímetro de
+
+3
+00:00:03,963 --> 00:00:06,145
+lluvia son mil
+litros de agua.
+
+4
+00:00:06,200 --> 00:00:09,179
+Con cincuenta milímetros ya
+son cincuenta mil litros.
+
+5
+00:00:09,233 --> 00:00:12,679
+Esa agua corre al punto más
+bajo aunque no tengas canal.
+
+6
+00:00:12,733 --> 00:00:15,040
+Mide tu superficie,
+ubica la salida y
+
+7
+00:00:15,040 --> 00:00:17,721
+calcula el caudal antes
+de elegir el canal.
+
+8
+00:00:17,767 --> 00:00:20,895
+Hazlo gratis en la calculadora
+hidráulica de ASSUR.
+

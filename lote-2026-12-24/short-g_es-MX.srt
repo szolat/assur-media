@@ -1,0 +1,45 @@
+1
+00:00:00,000 --> 00:00:01,164
+¿Cuántos pozos
+lleva?
+
+2
+00:00:01,233 --> 00:00:04,060
+Es red sanitaria con
+tubo de veinte a sesenta
+
+3
+00:00:04,060 --> 00:00:05,882
+y un centímetros de
+diámetro.
+
+4
+00:00:05,933 --> 00:00:09,862
+El manual de CONAGUA pide un pozo
+cada cien metros como máximo.
+
+5
+00:00:09,933 --> 00:00:12,525
+También va uno en cada
+cambio de dirección,
+
+6
+00:00:12,525 --> 00:00:14,152
+de diámetro o de
+pendiente.
+
+7
+00:00:14,200 --> 00:00:16,363
+Un tramo recto de
+trescientos ochenta
+
+8
+00:00:16,363 --> 00:00:18,701
+metros pide cuatro
+tramos y cinco pozos.
+
+9
+00:00:18,767 --> 00:00:21,980
+Revisa tu red gratis en
+la calculadora de ASSUR.
+
